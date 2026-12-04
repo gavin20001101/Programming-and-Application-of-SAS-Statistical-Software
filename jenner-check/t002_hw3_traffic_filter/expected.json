@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-04T17:01:17.997437Z",
+  "_captured_run_id": "r_c213dbfb89424300b51bc34b18f8cdc6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.FREEWAYS has 3 observations and 4 variables.",
+    "NOTE: The data set WORK.SURFACE has 5 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

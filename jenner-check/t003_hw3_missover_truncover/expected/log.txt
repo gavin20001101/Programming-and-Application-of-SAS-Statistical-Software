@@ -1,0 +1,98 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data icecreamsales;
+4          infile datalines firstobs = 3;
+5          input Flavor $ Location BoxedSales;
+6          datalines;
+13         ;
+14         run;
+NOTE: DATA WORK.ICECREAMSALES
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: The data set WORK.ICECREAMSALES has 4 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+15         data icecreamsales2;
+16         infile datalines firstobs = 3 obs = 5;
+17         input Flavor $ Location BoxedSales;
+18         datalines;
+25         ;
+26         run;
+NOTE: DATA WORK.ICECREAMSALES2
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: The data set WORK.ICECREAMSALES2 has 3 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+27
+28         data class102;
+29         infile datalines Missover;
+30         input Name $ Test1 Test2 Test3 Test4 Test5;
+31         datalines;
+35         ;
+36         run;
+NOTE: DATA WORK.CLASS102
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.CLASS102 has 3 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+37
+38         data HomeAddress;
+39         infile datalines  truncover;
+40         input Name $1-15 Number Street $22-37;
+41         list;
+42         datalines;
+46         ;
+47         run;
+NOTE: DATA WORK.HOMEADDRESS
+
+NOTE: Processing inline DATALINES (3 lines)
+RULE:     ----+----1----+----2----+----3----+----4
+43        Alice Wang     123  Main Street
+44        Bob Lin        45   Oak Ave
+45        Carol Chen     9    Pine
+
+NOTE: The data set WORK.HOMEADDRESS has 3 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+48         proc print data = icecreamsales; run;
+NOTE: PROC PRINT data=WORK.ICECREAMSALES
+
+
+NOTE: There were 4 observations read from the data set WORK.ICECREAMSALES.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+49         proc print data = icecreamsales2; run;
+NOTE: PROC PRINT data=WORK.ICECREAMSALES2
+
+
+NOTE: There were 3 observations read from the data set WORK.ICECREAMSALES2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+50         proc print data = class102; run;
+NOTE: PROC PRINT data=WORK.CLASS102
+
+
+NOTE: There were 3 observations read from the data set WORK.CLASS102.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+51         proc print data = HomeAddress; run;
+NOTE: PROC PRINT data=WORK.HOMEADDRESS
+
+
+NOTE: There were 3 observations read from the data set WORK.HOMEADDRESS.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

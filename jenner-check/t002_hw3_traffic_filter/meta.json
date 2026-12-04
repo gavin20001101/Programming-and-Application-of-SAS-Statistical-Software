@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hw3_traffic_filter",
+  "source_file": "作業三.sas",
+  "source_blob_sha": "806ab912fd0aa497d1c0f6231637ef7d0efbf011",
+  "source_commit": "5d194888539d7fe033ae2794c09c29024c97540e",
+  "notes": "Trailing @ and subsetting-if on traffic data from homework 3; infile path replaced by inline datalines"
+}

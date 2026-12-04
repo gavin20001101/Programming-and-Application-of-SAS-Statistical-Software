@@ -1,0 +1,51 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data freeways;
+4          infile datalines;
+5          input type $ @; if type = 'surface' then delete;
+6          input Name $ 9-38 AMTraffic PMTraffic;
+7          datalines;
+13         ;
+14         run;
+NOTE: DATA WORK.FREEWAYS
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.FREEWAYS has 3 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+15         data surface;
+16         infile datalines;
+17         input type $ Name $ 9-38 AMTraffic PMTraffic;
+18         if type = 'surface' or PMTraffic > 2000;
+19         datalines;
+26         ;
+27         run;
+NOTE: DATA WORK.SURFACE
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: The data set WORK.SURFACE has 5 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+28         proc print data = surface;
+29         run;
+NOTE: PROC PRINT data=WORK.SURFACE
+
+
+NOTE: There were 5 observations read from the data set WORK.SURFACE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+30         proc print data = freeways;
+31         run;
+NOTE: PROC PRINT data=WORK.FREEWAYS
+
+
+NOTE: There were 3 observations read from the data set WORK.FREEWAYS.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

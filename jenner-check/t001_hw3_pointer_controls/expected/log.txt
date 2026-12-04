@@ -1,0 +1,73 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data temperature;
+4          infile datalines;
+5          input city $ state $ / NormalHigh NormalLow / RecordHigh RecordLow;
+6          datalines;
+16         ;
+17         run;
+NOTE: DATA WORK.TEMPERATURE
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: The data set WORK.TEMPERATURE has 3 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+18         data temperature2;
+19         infile datalines;
+20         input city $ state $ #2 NormalHigh NormalLow #3 RecordHigh RecordLow;
+21         datalines;
+31         ;
+32         run;
+NOTE: DATA WORK.TEMPERATURE2
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: The data set WORK.TEMPERATURE2 has 3 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+33
+34         data rain;
+35         infile datalines;
+36         input City $ State $ NormalRain MeanDaysRain @@;
+37         datalines;
+40         ;
+41         run;
+NOTE: DATA WORK.RAIN
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.RAIN has 5 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+42         proc print data = temperature;
+43         run;
+NOTE: PROC PRINT data=WORK.TEMPERATURE
+
+
+NOTE: There were 3 observations read from the data set WORK.TEMPERATURE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+44         proc print data = temperature2;
+45         run;
+NOTE: PROC PRINT data=WORK.TEMPERATURE2
+
+
+NOTE: There were 3 observations read from the data set WORK.TEMPERATURE2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+46         proc print data = rain;
+47         run;
+NOTE: PROC PRINT data=WORK.RAIN
+
+
+NOTE: There were 5 observations read from the data set WORK.RAIN.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

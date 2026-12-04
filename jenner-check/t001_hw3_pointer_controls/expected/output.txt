@@ -1,0 +1,32 @@
+                                                   The Jenner System                17:00 Friday, December 4, 2026     1
+
+                                                       Normal    Normal    Record    Record
+                            Obs    city       state     High       Low      High       Low
+
+                             1     Nome        AK        55        44         88       29
+                             2     Miami       FL        90        75         97       65
+                             3     Raleigh     NC        88        68        105       50
+
+
+                                                   The Jenner System                17:00 Friday, December 4, 2026     2
+
+                                                       Normal    Normal    Record    Record
+                            Obs    city       state     High       Low      High       Low
+
+                             1     Nome        AK        55        44         88       29
+                             2     Miami       FL        90        75         97       65
+                             3     Raleigh     NC        88        68        105       50
+
+
+                                                   The Jenner System                17:00 Friday, December 4, 2026     3
+
+                                                                            Mean
+                                                                  Normal    Days
+                                       Obs    City       State     Rain     Rain
+
+                                        1     Nome        AK        2.5      15
+                                        2     Miami       FL        6.1      18
+                                        3     Raleigh     NC        3.7      12
+                                        4     Boston      MA        3.4      12
+                                        5     Seattle     WA        3.0      19
+

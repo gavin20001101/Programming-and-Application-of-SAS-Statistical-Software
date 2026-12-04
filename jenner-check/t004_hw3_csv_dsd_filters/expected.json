@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T17:01:18.020646Z",
+  "_captured_run_id": "r_9e3608e23cd141449eb1378b4c851442",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MUSIC has 4 observations and 6 variables.",
+    "NOTE: The data set WORK.MUSIC2 has 2 observations and 6 variables.",
+    "NOTE: The data set WORK.MUSIC3 has 2 observations and 6 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
