@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hw3_missover_truncover",
+  "source_file": "作業三.sas",
+  "source_blob_sha": "806ab912fd0aa497d1c0f6231637ef7d0efbf011",
+  "source_commit": "5d194888539d7fe033ae2794c09c29024c97540e",
+  "notes": "FIRSTOBS/OBS, MISSOVER, TRUNCOVER from homework 3; infile paths replaced by inline datalines"
+}

@@ -1,0 +1,61 @@
+                                                   The Jenner System                17:01 Friday, December 4, 2026     1
+
+                                                   The CORR Procedure
+
+                                              1  With Variables:  PART_DOT
+                                              1       Variables:  DRUG_DOT
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     PART_DOT        10   175.50000   170.62711        1755    20.00000   500.00000
+                     DRUG_DOT        10   785.00000   726.11982        7850   100.00000  2200.00000
+
+
+                                        Pearson Correlation Coefficients, N = 10
+                                              Prob > |r| under H0: Rho=0
+
+                                                               DRUG_DOT
+
+                                                 PART_DOT       0.99598
+                                                                 <.0001
+
+                                                   The Jenner System                17:01 Friday, December 4, 2026     2
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : MED_DOT
+
+                                                         N
+                                             sex       Obs            Mean
+                                             -----------------------------
+                                             Female      5    5140.0000000
+
+                                             Male        5    4780.0000000
+                                             -----------------------------
+
+
+                                                   The Jenner System                17:01 Friday, December 4, 2026     3
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : MED_DOT
+
+                                                                 N
+                                           agedis    sex       Obs             Mean
+                                     ----------------------------------------------
+                                                1    Female      1     2100.0000000
+
+                                                     Male        2     1350.0000000
+
+                                                2    Female      3     3866.6666667
+
+                                                     Male        1     3300.0000000
+
+                                                3    Male        2     8950.0000000
+
+                                                4    Female      1    12000.0000000
+                                     ----------------------------------------------
+

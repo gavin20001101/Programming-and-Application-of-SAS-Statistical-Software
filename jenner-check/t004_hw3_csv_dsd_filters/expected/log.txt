@@ -1,0 +1,83 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data Music;
+4          infile datalines  dlm = ',' dsd missover;
+5          input BandName :$30. GigDate :MMDDYY10. EightPM NightPM TenPM ElevenPM;
+6          list;
+7          datalines;
+12         ;
+13         run;
+NOTE: DATA WORK.MUSIC
+
+NOTE: Processing inline DATALINES (4 lines)
+RULE:     ----+----1----+----2----+----3----+----4
+8         Lazy Stevens,03/17/2022,45,38,52,40
+9         "Bell, Book and Candle",03/18/2022,30,35,,20
+10        Screaming Meemies,03/19/2022,50,60,55,48
+11        Ice Plant,03/20/2022,20,25,30
+
+NOTE: The data set WORK.MUSIC has 4 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+14
+15         data Music2;
+16         infile datalines  dlm = ',' dsd missover;
+17         input BandName :$30. GigDate :MMDDYY10. EightPM NightPM TenPM ElevenPM;
+18         if EightPM>40 and TenPM>50;
+19         list;
+20         datalines;
+25         ;
+26         run;
+NOTE: DATA WORK.MUSIC2
+
+NOTE: Processing inline DATALINES (4 lines)
+RULE:     ----+----1----+----2----+----3----+----4
+21        Lazy Stevens,03/17/2022,45,38,52,40
+23        Screaming Meemies,03/19/2022,50,60,55,48
+
+NOTE: The data set WORK.MUSIC2 has 2 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+27         proc print data = music2;
+28         format GigDate MMDDYY10.;
+29         run;
+NOTE: PROC PRINT data=WORK.MUSIC2
+
+
+NOTE: There were 2 observations read from the data set WORK.MUSIC2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+30
+31         data Music3;
+32         infile datalines  dlm = ',' dsd missover;
+33         input BandName :$30. GigDate :MMDDYY10. EightPM NightPM TenPM ElevenPM;
+34         if EightPM>40 or TenPM>50;
+35         list;
+36         datalines;
+41         ;
+42         run;
+NOTE: DATA WORK.MUSIC3
+
+NOTE: Processing inline DATALINES (4 lines)
+RULE:     ----+----1----+----2----+----3----+----4
+37        Lazy Stevens,03/17/2022,45,38,52,40
+39        Screaming Meemies,03/19/2022,50,60,55,48
+
+NOTE: The data set WORK.MUSIC3 has 2 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+43         proc print data = music3;
+44         format GigDate MMDDYY10.;
+45         run;
+NOTE: PROC PRINT data=WORK.MUSIC3
+
+
+NOTE: There were 2 observations read from the data set WORK.MUSIC3.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

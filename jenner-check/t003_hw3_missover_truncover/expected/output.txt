@@ -1,0 +1,38 @@
+                                                   The Jenner System                17:01 Friday, December 4, 2026     1
+
+                                                                         Boxed
+                                          Obs    Flavor      Location    Sales
+
+                                           1     Vanilla         1        200
+                                           2     Chocolat        2        150
+                                           3     Mint            3         90
+                                           4     Strawber        1        120
+
+
+                                                   The Jenner System                17:01 Friday, December 4, 2026     2
+
+                                                                         Boxed
+                                          Obs    Flavor      Location    Sales
+
+                                           1     Vanilla         1        200
+                                           2     Chocolat        2        150
+                                           3     Mint            3         90
+
+
+                                                   The Jenner System                17:01 Friday, December 4, 2026     3
+
+                                Obs    Name    Test1    Test2    Test3    Test4    Test5
+
+                                 1     Amy       90       85       77       92       88
+                                 2     Ben       70       65       80        .        .
+                                 3     Cara      95       91        .        .        .
+
+
+                                                   The Jenner System                17:01 Friday, December 4, 2026     4
+
+                                       Obs    Name          Number    Street
+
+                                        1     Alice Wang      123     ain Street
+                                        2     Bob Lin          45     ak Ave
+                                        3     Carol Chen        9     ine
+

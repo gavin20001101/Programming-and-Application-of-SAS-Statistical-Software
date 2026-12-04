@@ -1,0 +1,78 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* sample rows standing in for sasuser.H_nhi_ipdte96 */
+4          data H_nhi_ipdte96;
+5          input ID_S birth_ym :$6. in_date :$8. DRUG_DOT PART_DOT MED_DOT;
+6          datalines;
+17         ;
+18         run;
+NOTE: DATA WORK.H_NHI_IPDTE96
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: The data set WORK.H_NHI_IPDTE96 has 10 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+19         data homework2; set work.H_nhi_ipdte96;
+20         run;
+NOTE: DATA WORK.HOMEWORK2
+
+
+NOTE: There were 10 observations read from the data set WORK.H_NHI_IPDTE96.
+NOTE: The data set WORK.HOMEWORK2 has 10 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+21         proc corr data= homework2;
+22         var DRUG_DOT;
+23         with PART_DOT;
+24         run;
+NOTE: PROC CORR data=WORK.HOMEWORK2
+
+25         data homework3; set work.H_nhi_ipdte96;
+26         /*性別*/
+27         length sex $6;
+28         if ID_S = 1 then sex = 'Male';
+29         if ID_S = 2 then sex = 'Female';
+30         run;
+NOTE: DATA WORK.HOMEWORK3
+
+
+NOTE: There were 10 observations read from the data set WORK.H_NHI_IPDTE96.
+NOTE: The data set WORK.HOMEWORK3 has 10 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+31         proc means data = homework3 mean;
+32         class sex;
+33         var MED_DOT;
+34         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+35         data homework4; set homework3;
+36         /*AGE*/
+37         birth_ymd = input (birth_ym, yymmn6.);
+38         in_datenum = input (in_date, yymmdd8.);
+39         age = int(YRDIF(birth_ymd, in_datenum,'actual'));
+40         /*分組*/
+41         if 0<=age<20 then agedis = 1;
+42         if 20<=age<40 then agedis = 2;
+43         if 40<=age<60 then agedis = 3;
+44         if 60<=age<80 then agedis = 4;
+45         if 80<=age then agedis = 5;
+46         proc means data = homework4 mean;
+NOTE: DATA WORK.HOMEWORK4
+
+
+NOTE: There were 10 observations read from the data set WORK.HOMEWORK3.
+NOTE: The data set WORK.HOMEWORK4 has 10 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+47         class agedis sex;
+48         var MED_DOT;
+49         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T17:01:17.985647Z",
+  "_captured_run_id": "r_cca3624c9b4b468789919f5d6537e596",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TEMPERATURE has 3 observations and 6 variables.",
+    "NOTE: The data set WORK.TEMPERATURE2 has 3 observations and 6 variables.",
+    "NOTE: The data set WORK.RAIN has 5 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

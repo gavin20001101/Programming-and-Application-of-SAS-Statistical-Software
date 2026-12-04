@@ -1,0 +1,19 @@
+                                                   The Jenner System                17:01 Friday, December 4, 2026     1
+
+                            Obs    type       Name                   AMTraffic    PMTraffic
+
+                             1     freeway    Edens Expressway          1800         2200
+                             2     surface    Lake Shore Drive           900         1100
+                             3     freeway    Kennedy Expressway        2500         2900
+                             4     surface    Michigan Avenue           1500         2300
+                             5     freeway    Dan Ryan Expressway       2100         2600
+
+
+                                                   The Jenner System                17:01 Friday, December 4, 2026     2
+
+                            Obs    type       Name                   AMTraffic    PMTraffic
+
+                             1     freeway    Edens Expressway          1800         2200
+                             2     freeway    Kennedy Expressway        2500         2900
+                             3     freeway    Dan Ryan Expressway       2100         2600
+

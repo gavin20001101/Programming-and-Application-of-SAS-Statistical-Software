@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-04T17:01:18.032270Z",
+  "_captured_run_id": "r_6dd5a34f6c2b4a3899b820fb09119f08",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.H_NHI_IPDTE96 has 10 observations and 6 variables.",
+    "NOTE: The data set WORK.HOMEWORK2 has 10 observations and 6 variables.",
+    "NOTE: The data set WORK.HOMEWORK3 has 10 observations and 7 variables.",
+    "NOTE: The data set WORK.HOMEWORK4 has 10 observations and 11 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

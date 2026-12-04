@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hw6_means_by_age_sex",
+  "source_file": "作業六.sas",
+  "source_blob_sha": "90354d20c09ad56e323aa9b9b7dae718518c3733",
+  "source_commit": "5d194888539d7fe033ae2794c09c29024c97540e",
+  "notes": "Homework 6 CORR and MEANS by sex/age group; sasuser dataset replaced by 10 inline sample rows in WORK"
+}
